@@ -1,4 +1,3 @@
-# 🚀 MKS SOUROV | Full-Stack Developer & Mobile App Engineer
 
 \<!-- ==================== HEADER ==================== -->
 
