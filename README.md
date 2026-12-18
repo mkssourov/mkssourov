@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm MKS SOUROV</h1>
-<h3 align="center">A passionate frontend developer from Bangladesh</h3>
+<h3 align="center">A passionate frontend,Backensd,Databass, developer & Androide,ios Appe developer from Bangladesh</h3>
 
 - 🔭 I’m currently working on [SWADHIN E-commerce](https://swadhin.com.bd/)
 
